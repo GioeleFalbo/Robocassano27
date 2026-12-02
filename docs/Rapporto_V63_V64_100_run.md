@@ -58,8 +58,7 @@ La V64 deriva dalla V63 locale. Integra i FIX 153–156 per curva, conferma dell
 
 La diagnosi della porta cerca un avvio dichiarato del seguilinea esterno quando la posa del simulatore è oltre 5 cm dentro l’arena. Le LoP in curva si contano sulle tre celle a cavallo della doppia curva, prima del primo ingresso in arena. Il confronto misura le quattro correzioni insieme su due tracciati di base con diverse disposizioni dell’arena. La visione YOLO è simulata.
 
-- [Tabella affiancata delle 100 gare](confronto_100_semi.csv)
-- [Replay comparativi](replay_confronto.html)
-- [Archivio delle 100 gare V64](../V64_rcj27_20261202_221328/risultati_V64.zip)
-- [Controller V64](../../ClaudeRob_V64.zip)
+- [Tabella affiancata delle 100 gare](Confronto_V63_V64_100_semi.csv)
+- [Statistiche in formato JSON](Statistiche_V63_V64_100_run.json)
+- [Pacchetto con il codice V64](../ClaudeRob_V64.zip)
 
