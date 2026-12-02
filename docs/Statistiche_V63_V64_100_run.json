@@ -1,0 +1,150 @@
+{
+  "metriche": {
+    "totale": {
+      "V64": {
+        "n": 100,
+        "arrivi": 65,
+        "uscite": 90,
+        "ingressi": 100,
+        "tre": 92,
+        "tre_e_arrivo": 65,
+        "vittime": 289,
+        "lop": 6,
+        "lop_curva": 0,
+        "urti": 416,
+        "false_uscite": 0,
+        "nere_premature": 0,
+        "rilasci_fuori": 0,
+        "punti_media": 1582.96,
+        "ingresso_mediana": 235.97
+      },
+      "V63": {
+        "n": 100,
+        "arrivi": 42,
+        "uscite": 62,
+        "ingressi": 100,
+        "tre": 84,
+        "tre_e_arrivo": 38,
+        "vittime": 280,
+        "lop": 44,
+        "lop_curva": 34,
+        "urti": 355,
+        "false_uscite": 8,
+        "nere_premature": 8,
+        "rilasci_fuori": 1,
+        "punti_media": 1408.83,
+        "ingresso_mediana": 235.97
+      }
+    },
+    "rcj2026": {
+      "V64": {
+        "n": 48,
+        "arrivi": 41,
+        "uscite": 46,
+        "ingressi": 48,
+        "tre": 44,
+        "tre_e_arrivo": 41,
+        "vittime": 139,
+        "lop": 4,
+        "lop_curva": 0,
+        "urti": 202,
+        "false_uscite": 0,
+        "nere_premature": 0,
+        "rilasci_fuori": 0,
+        "punti_media": 1392.95,
+        "ingresso_mediana": 180.55
+      },
+      "V63": {
+        "n": 48,
+        "arrivi": 38,
+        "uscite": 42,
+        "ingressi": 48,
+        "tre": 41,
+        "tre_e_arrivo": 35,
+        "vittime": 135,
+        "lop": 8,
+        "lop_curva": 0,
+        "urti": 205,
+        "false_uscite": 4,
+        "nere_premature": 4,
+        "rilasci_fuori": 0,
+        "punti_media": 1318.07,
+        "ingresso_mediana": 180.55
+      }
+    },
+    "contorto": {
+      "V64": {
+        "n": 52,
+        "arrivi": 24,
+        "uscite": 44,
+        "ingressi": 52,
+        "tre": 48,
+        "tre_e_arrivo": 24,
+        "vittime": 150,
+        "lop": 2,
+        "lop_curva": 0,
+        "urti": 214,
+        "false_uscite": 0,
+        "nere_premature": 0,
+        "rilasci_fuori": 0,
+        "punti_media": 1758.35,
+        "ingresso_mediana": 243.41
+      },
+      "V63": {
+        "n": 52,
+        "arrivi": 4,
+        "uscite": 20,
+        "ingressi": 52,
+        "tre": 43,
+        "tre_e_arrivo": 3,
+        "vittime": 145,
+        "lop": 36,
+        "lop_curva": 34,
+        "urti": 150,
+        "false_uscite": 4,
+        "nere_premature": 4,
+        "rilasci_fuori": 1,
+        "punti_media": 1492.62,
+        "ingresso_mediana": 309.77
+      }
+    }
+  },
+  "nuovi_arrivi": [
+    1003,
+    1004,
+    1005,
+    1010,
+    1011,
+    1013,
+    1016,
+    1018,
+    1021,
+    1030,
+    1032,
+    1035,
+    1043,
+    1048,
+    1058,
+    1061,
+    1062,
+    1072,
+    1076,
+    1077,
+    1086,
+    1088,
+    1090,
+    1093,
+    1096,
+    1099
+  ],
+  "arrivi_persi": [
+    1002,
+    1031,
+    1097
+  ],
+  "impronte_controller": {
+    "V64": "74c8fc49d45d7c9dc5376b703d430a80767622916f41ea31e61be97f3c80b69d",
+    "V63": "77466e04680becb6023eff5db5cbedffb02b6095127a6f9865c43c39ecc9f51b"
+  }
+}
+
