@@ -9,7 +9,7 @@
   |                                                                                   |
   |        -=[  RoboCup Junior  :::  Rescue Line  :::  Cassano allo Ionio  ]=-        |
   |                                                                                   |
-  |       [ ClaudeRob V45 ]     [ 111 FIX ]     [ una scatola nera alla volta ]       |
+  |       [ ClaudeRob V65 ]     [ 156 FIX ]     [ una scatola nera alla volta ]       |
   `-=================================================================================-'
 ```
 
@@ -19,8 +19,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/RoboCup%20Junior-Rescue%20Line-1f8a70" alt="RoboCup Junior Rescue Line">
-  <img src="https://img.shields.io/badge/codice-ClaudeRob%20V45-0d1b2a" alt="Versione ClaudeRob V45">
-  <img src="https://img.shields.io/badge/FIX-111-d64545" alt="111 correzioni">
+  <img src="https://img.shields.io/badge/codice-ClaudeRob%20V65-0d1b2a" alt="Versione ClaudeRob V65">
+  <img src="https://img.shields.io/badge/FIX-156-d64545" alt="Ultimo FIX: 156">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-5-c51a4a?logo=raspberrypi&logoColor=white" alt="Raspberry Pi 5">
   <img src="https://img.shields.io/badge/Python-3-3776ab?logo=python&logoColor=white" alt="Python 3">
   <img src="https://img.shields.io/badge/simulatore-V32-6b7280" alt="Simulatore V32">
@@ -83,8 +83,8 @@ flowchart LR
     P --> R
 ```
 
-Dal primo programma della squadra a oggi: **111 correzioni** (FIX), ognuna con il suo perché, raccontate nel
-[`CHANGELOG`](ClaudeRob_V45/CHANGELOG.md).
+Le correzioni del codice, fino al **FIX 156**, sono raccontate nel
+[`CHANGELOG`](ClaudeRob_V65/CHANGELOG.md).
 
 ## 👥 La squadra
 
@@ -118,7 +118,7 @@ Nel simulatore V32 la V41 completa la **pista della scuola a piastrelle** (ponte
 
 | Cartella | Cosa c'è |
 |---|---|
-| [`ClaudeRob_V45/`](ClaudeRob_V45/) | il codice del robot (ultima versione). Sul Raspberry parte da solo da `~/ClaudeRob_GARA` |
+| [`ClaudeRob_V65/`](ClaudeRob_V65/) | il codice del robot (versione sperimentale, derivata dalla V64; solo numero versione aggiornato). Sul Raspberry parte da solo da `~/ClaudeRob_GARA` |
 | [`ClaudeRob_V44/`](ClaudeRob_V44/), [`ClaudeRob_V43/`](ClaudeRob_V43/), [`ClaudeRob_V42/`](ClaudeRob_V42/), [`ClaudeRob_V41/`](ClaudeRob_V41/), [`ClaudeRob_V40/`](ClaudeRob_V40/), [`ClaudeRob_V39/`](ClaudeRob_V39/) | le versioni precedenti, tenute per i confronti nel simulatore |
 | [`ClaudeRob_Simulatore_V32/`](ClaudeRob_Simulatore_V32/) | il simulatore (Python 3 + `numpy` + `opencv-python`), con la pista della scuola **a piastrelle**: ponte sopra il tunnel, rampe di 21°, altalena, luci e ombre, cono vero del laser ([mappa](ClaudeRob_Simulatore_V32/mappa_scuola.png)) |
 | [`ClaudeRob_Simulatore_V31/`](ClaudeRob_Simulatore_V31/) | il simulatore precedente, tenuto per i confronti |
@@ -139,7 +139,7 @@ Nel simulatore V32 la V41 completa la **pista della scuola a piastrelle** (ponte
 ```
 pip3 install numpy opencv-python
 cd Strumenti_prove_Claude
-python3 gira.py ../ClaudeRob_V45 prova scuola_nuova 480 seme=1
+python3 gira.py ../ClaudeRob_V65 prova scuola_nuova 480 seme=1
 ```
 
 E per vederlo muoversi nel browser:

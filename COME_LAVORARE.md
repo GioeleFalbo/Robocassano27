@@ -125,7 +125,7 @@ italiano semplice"*, *"cosa fa questa riga?"*. E spiegatevelo a vicenda: insegna
 Dalla cartella `Strumenti_prove_Claude`:
 
 ```
-python3 gira.py ../ClaudeRob_V45 prova scuola 480 seme=1
+python3 gira.py ../ClaudeRob_V65 prova scuola 480 seme=1
 ```
 
 Risultato atteso (V39 e V40): **arrivo** in 255-259 s con i semi da 1 a 6. Prova anche le altre piste
@@ -133,7 +133,7 @@ Risultato atteso (V39 e V40): **arrivo** in 255-259 s con i semi da 1 a 6. Prova
 
 ```
 python3 gira.py ../ClaudeRob_V44 prima rcj2026 480 seme=1
-python3 gira.py ../ClaudeRob_V45 dopo  rcj2026 480 seme=1
+python3 gira.py ../ClaudeRob_V65 dopo  rcj2026 480 seme=1
 ```
 
 I risultati di riferimento sono in `CLAUDE.md` (sezione "Il simulatore"). Altre prove (porte, altalena) sono descritte
@@ -141,10 +141,10 @@ in `Strumenti_prove_Claude/LEGGIMI.md`. Per vedere la gara nel browser:
 
 ```
 cd ../ClaudeRob_Simulatore_V32
-python3 crea_replay.py confronto.html replay_prima.json:"V44" replay_dopo.json:"V45"
+python3 crea_replay.py confronto.html replay_prima.json:"V64" replay_dopo.json:"V65"
 ```
 
-La batteria completa di Shuri (circa 16 gare): da `Laboratorio Shuri`, `python3 batteria.py ../ClaudeRob_V45`.
+La batteria completa di Shuri (circa 16 gare): da `Laboratorio Shuri`, `python3 batteria.py ../ClaudeRob_V65`.
 
 ## 6. Le scatole nere
 
